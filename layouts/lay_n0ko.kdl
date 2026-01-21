@@ -1,0 +1,6 @@
+layout {
+    pane split_direction="verticle",
+    pane_command="ls" {
+        args = "al"
+      }
+  }

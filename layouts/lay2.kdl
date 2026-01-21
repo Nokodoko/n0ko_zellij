@@ -1,0 +1,17 @@
+layout {
+    pane split_direction="vertical"{
+        pane edit="./test.lua"
+        pane split_direction="horizontal"{
+            pane command="cmatrix"
+        }
+        tab{
+            pane split_direction="vertical"{
+                pane {
+                    pane command="config"
+                }
+            }
+        }
+    }
+}
+
+pane_frames true

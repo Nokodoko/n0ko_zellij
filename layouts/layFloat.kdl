@@ -1,0 +1,21 @@
+tabs:
+  - direction: Horizontal
+    parts:
+      - direction: Vertical
+        parts:
+          - plugin: strider
+          - type: Pane
+      - direction: Vertical
+        parts:
+          - type: Pane
+            size: 0.5
+  - direction: Horizontal
+    parts:
+      - direction: Vertical
+        parts:
+          - type: Pane
+            size: 0.5
+            position: Absolute
+            origin:
+              x: 0.25
+              y: 0.25
